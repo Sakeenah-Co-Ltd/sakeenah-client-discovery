@@ -8,7 +8,7 @@ Plain HTML, CSS and vanilla JavaScript. No frameworks, no build step, no externa
 
 ## Configuration
 
-Everything adjustable lives in `assets/js/config.js`. The Formspree endpoint is already set to `https://formspree.io/f/mgojjpon`.
+Everything adjustable lives in `assets/js/config.js`. The Formspree endpoint is already set to `https://formspree.io/f/xkjbyvlz`.
 
 If the endpoint is ever reset to the `YOUR_FORM_ID` placeholder, the form still runs end to end but sends nothing: the payload is logged to the console and the success screen shows a developer note.
 
