@@ -8,7 +8,7 @@ const CONFIG = {
      1. FORMSPREE ENDPOINT  ← paste yours here
      Create a form at https://formspree.io, copy the endpoint, replace below.
      -------------------------------------------------------------------- */
-  formspreeEndpoint: 'https://formspree.io/f/mgojjpon',
+  formspreeEndpoint: 'https://formspree.io/f/xkjbyvlz',
 
   /* --------------------------------------------------------------------
      2. Email subject line. The client's business name is appended, giving
